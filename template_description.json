@@ -1,0 +1,47 @@
+{
+  "Authors": [
+    "Fonov V",
+    "Evans AC",
+    "Botteron K",
+    "Almli CR",
+    "McKinstry RC",
+    "Collins DL"
+  ],
+  "BIDSVersion": "1.11.0",
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "Description": "Unbiased mask-free nonlinear symmetric average of 152 healthy adult ICBM MRI scans with 55 mm extended inferior head-and-neck coverage.",
+  "Identifier": "MNI152NLin2020ExtSym",
+  "License": "LicenseRef-HPND-MNI",
+  "Name": "ICBM 152 Extended Nonlinear Symmetrical template (2020)",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2010.07.033",
+    "https://doi.org/10.1016/S1053-8119(09)70884-5",
+    "https://doi.org/10.1007/3-540-48714-X_16",
+    "https://doi.org/10.1038/s41597-020-0557-9",
+    "https://nist.mni.mcgill.ca/icbm-152-extended-nonlinear-atlases-2020/"
+  ],
+  "Species": "Homo sapiens",
+  "TemplateFlowVersion": "2.0.0",
+  "Version": "2020",
+  "res": {
+    "1": {
+      "zooms": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        193,
+        239,
+        263
+      ],
+      "origin": [
+        -96.0,
+        -132.0,
+        -148.0
+      ]
+    }
+  }
+}

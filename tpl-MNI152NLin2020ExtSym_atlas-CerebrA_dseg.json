@@ -1,0 +1,14 @@
+{
+  "hemisphere": {
+    "Description": "Brain hemisphere of the labeled region (L or R)."
+  },
+  "mindboggle_index": {
+    "Description": "Original Mindboggle-101 / DKT integer label ID."
+  },
+  "dice_kappa": {
+    "Description": "Dice kappa overlap between registered Mindboggle-101 label and manually corrected CerebrA label."
+  },
+  "notes": {
+    "Description": "Manual editing notes from Manera et al. (2020)."
+  }
+}

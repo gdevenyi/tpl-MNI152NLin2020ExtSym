@@ -1,0 +1,18 @@
+{
+  "Name": "Cerebrum Atlas (CerebrA)",
+  "License": "CC0-1.0",
+  "Description": "Cortical and subcortical labels from Mindboggle-101 registered nonlinearly and manually edited on the symmetric ICBM 152 template, adapted to the 2020 extended symmetric space (Manera et al., 2020).",
+  "Authors": [
+    "Manera AL",
+    "Dadar M",
+    "Fonov V",
+    "Collins DL"
+  ],
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-020-0557-9",
+    "https://doi.org/10.12751/g-node.be5e62"
+  ]
+}

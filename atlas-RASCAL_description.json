@@ -1,0 +1,19 @@
+{
+  "Name": "RASCAL Cerebellar Lobule Atlas",
+  "License": "LicenseRef-HPND-MNI",
+  "Description": "Majority-vote cerebellar lobule, vermis, peduncle, and white-matter parcellation from 16 manually segmented healthy ICBM adults (Weier et al., 2014).",
+  "Authors": [
+    "Weier K",
+    "Fonov V",
+    "Lavoie K",
+    "Doyon J",
+    "Collins DL"
+  ],
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1002/hbm.22529",
+    "https://doi.org/10.1016/j.neuroimage.2010.07.033"
+  ]
+}

@@ -1,0 +1,32 @@
+index	name	color	hemisphere
+101	Lobule I and II	#FFAD3E	R
+103	Lobule III	#000000	R
+105	Lobule IV	#D8BFD8	R
+107	Lobule V	#DB7093	R
+109	Lobule VI	#FF00FF	R
+113	Crus I	#002C97	R
+115	Crus II	#00FA9A	R
+117	Lobule VII B	#E0C000	R
+119	Lobule VIII A	#CD5C5C	R
+121	Lobule VIII B	#5F9EA0	R
+123	Lobule IX	#FF4500	R
+125	Lobule X	#B0C4DE	R
+131	Lobule I and II	#FF0000	L
+133	Lobule III	#0000FF	L
+135	Lobule IV	#00FFFF	L
+137	Lobule V	#FFEFD5	L
+139	Lobule VI	#CD853F	L
+143	Crus I	#008B8B	L
+145	Crus II	#FFE4E1	L
+147	Lobule VII B	#DDA0DD	L
+149	Lobule VIII A	#FF4040	L
+153	Lobule IX	#4B0082	L
+155	Lobule X	#3CB371	L
+171	Lobule VIII B	#EEE8AA	L
+200	Middle cerebellar peduncle	#E5FD00	R
+201	Superior cerebellar peduncle	#2CFF36	R
+210	Vermis	#32D21E	n/a
+300	Middle cerebellar peduncle	#FF8BFF	L
+301	Superior cerebellar peduncle	#FF006D	L
+400	Cerebellar white matter	#D2CE00	L
+500	Cerebellar white matter	#FCF9F7	R
